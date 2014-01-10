@@ -5,7 +5,7 @@ The Indexing Module provides 2 broad set of indexing capabilities
 
 ## K-mer locations
 
-[K-mer Lookup Table Design](docs/KMerLUT.pdf)
+[K-mer Lookup Table Design](docs/KmerLUT.pdf)
 
 ## K-mer relationship and counts
 
