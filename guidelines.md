@@ -44,3 +44,15 @@ We base our _style_ and _best practice_ guidelines on the ones at [geosoft.no](h
 * **83.** Don't put the function return type on a separate line.
 * **85.** Don't put a space between the function name and the first `(`. DO: `foo(bar)`, NOT: `foo (bar)`.
 * **90.** - **94.** We use Doxygen style comments.
+
+
+## Practice guideline modifications:
+
+* **10.** If no copy constructor and/or assignment operator is defined, disallow those operations by declaring but not defining a private copy constructor and assignment operator. This can be done with Google's `DISALLOW_COPY_AND_ASSIGN` macro.
+* **16.** The `==` and `!=` operators don't always need to be implemented .
+
+## Additional best practice policies/guidelines
+
+Additionally to the practice guidelines from [geosoft.no](http://geosoft.no/) we use part of the [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml). 
+
+* See our [Additional practice guidelines](google style guide)
