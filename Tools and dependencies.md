@@ -36,4 +36,4 @@ gcc
 ## In code logging
 
 * [Boost.Log](http://boost-log.sourceforge.net/libs/log/doc/html/index.html)
-* wrap in own `logging.h` which defines MACROs or `constexpr` functions for `LOG(..)` and `DEBUG(..)` etc. This way the logging "back-end" can easily be replaced.
+* wrapped in own `logging.h` which defines MACROs or `constexpr` functions for `LOG(..)` and `DEBUG(..)` etc. This way the logging "back-end" can easily be replaced.
