@@ -4,7 +4,7 @@
 
 Take a look at the following pages:
 
-* [C++ Style Guide/Policy](Style Guide)
+* [C++ Style Guide/Policy](guidelines)
 * [Tools and project dependencies](Tools and dependencies)
 
 
