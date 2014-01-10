@@ -1,5 +1,9 @@
 # Welcome
 
+## Developers
+ Go check out our [C++ Style Guide/Policy](Style Guide)
+
+
 Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
 
 ## Wiki features
