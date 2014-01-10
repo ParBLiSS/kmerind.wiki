@@ -11,8 +11,3 @@ Take a look at the following pages:
 ## Modules
 
 * [Indexing](Indexing)
-
-
-## Old
-[old default wiki](defaultwiki) (might need this as a reference later on)
-
