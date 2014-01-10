@@ -40,4 +40,7 @@ We base our _style_ and _best practice_ guidelines on the ones at [geosoft.no](h
           // do something else
         }
 
-* list ctd
+* **81.** Same thing as in **75.** (see above)
+* **83.** Don't put the function return type on a separate line.
+* **85.** Don't put a space between the function name and the first `(`. DO: `foo(bar)`, NOT: `foo (bar)`.
+* **90.** - **94.** We use Doxygen style comments.
