@@ -1,0 +1,1355 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<!-- saved from url=(0046)http://geosoft.no/development/cpppractice.html -->
+<html><script>var urchinTracker=function(){},_gaq={push:function(){try {if(arguments[0][0]=='_link')window.location.href=arguments[0][1]}catch(er){}}},_gat={_createTracker:function(){}, _getTracker:function(){return{__noSuchMethod__:function(){},_link:function(o){if(o)location.href=o;},_linkByPost:function(){return true;},_getLinkerUrl:function(o){return o;},_trackEvent:function(){}}}};</script><!--
+*******************************************************************************
+  Google Analytics
+*******************************************************************************
+--><head><meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1"><script type="text/javascript" async="" src="http://www.google-analytics.com/ga.js"></script><script type="text/javascript">
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-23819188-1']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+</script>
+
+
+
+<!--
+*******************************************************************************
+  Page header
+*******************************************************************************
+-->
+
+   <title> C++ Programming Practice Guideline </title>
+   <meta name="Author" content="Geotechnical Software Services">
+   <meta name="Keywords" content="c++, c, programming, code, style, guideline, guidelines, recommendation, recommendations, layout, standard, conventions, standardization, naming, names, indentation, block, readability, maintainability, mixed case, suffix, prefix, statement, statements, conditional, white space, align, alignment comments, code complete, steve mcconnel, geosoft, geotechnical, software, services, stavanger, norway">
+   <meta name="Description" content="C++ Programming Style Guidelines. GeoSoft&#39;s 70+ style rules for C/C++ developers including naming conventions, code layout, commenting and more.">
+   
+   <link rel="STYLESHEET" href="./cpppractice_files/style.css" type="text/css">
+<style type="text/css"></style><style type="text/css"></style><style>#jsqgklgtxogvihnhwboaihtlaqfkpechhpdbntxogvi{border:solid 2px #fff !important;box-sizing:content-box !important;color:#fff !important;display:block !important;height:auto !important;margin:0 !important;opacity:0.9 !important;padding:7px 10px !important;position:fixed !important;visibility:visible !important;width:auto !important;z-index:2147483647 !important;-webkit-border-radius:5px !important;-webkit-box-shadow:0px 0px 20px #000 !important;-webkit-box-sizing:content-box !important;}.jsqgklgtxogvihnhwboaihtlaqfkpechhpdbntxogvi-blocked{color:#777 !important;display:inline !important;text-decoration:line-through !important;}#jsqgklgtxogvihnhwboaihtlaqfkpechhpdbntxogvi br{display:block !important;}#jsqgklgtxogvihnhwboaihtlaqfkpechhpdbntxogvi span{background:transparent !important;}#jsqgklgtxogvihnhwboaihtlaqfkpechhpdbntxogvi div{border:0 !important;margin:0 !important;padding:0 !important;width:auto !important;letter-spacing:normal !important;font:13px Arial,Helvetica !important;text-align:left !important;text-shadow:none !important;text-transform:none !important;word-spacing:normal !important;}#jsqgklgtxogvihnhwboaihtlaqfkpechhpdbntxogvi a{font-weight:normal !important;background:none !important;text-decoration:underline !important;color:#fff !important;}@media print{#jsqgklgtxogvihnhwboaihtlaqfkpechhpdbntxogvi{display:none !important;}}</style></head>
+
+
+<body bgcolor="white" link="7a88a1" vlink="7a88a1" marginwidth="20" marginheight="20">
+
+<!--
+*******************************************************************************
+   Document content on right hand side
+*******************************************************************************
+-->
+
+<center>
+<h1 class="title">C++ Programming Practice Guidelines</h1>
+<em>Geotechnical Software Services</em><br>
+<em>Version 1.0, January 2011</em><br>
+<em>Copyright © 2011</em><br>
+
+<br>
+
+This document is available at
+<a href="./cpppractice_files/cpppractice.html">
+http://geosoft.no/development/cpppractice.html</a>
+</center>
+
+<p>
+
+</p><hr size="1">
+
+<h1>Table of Content</h1>
+
+<table cellpadding="8" border="0" cellspacing="0"><tbody><tr><td>
+  <script type="text/javascript"><!--
+    google_ad_client = "ca-pub-1737499834905788";
+    /* CppPractice */
+    google_ad_slot = "4558416304";
+    google_ad_width = 728;
+    google_ad_height = 90;
+    //-->
+  </script>
+  <script type="text/javascript" src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+  </script>
+</td></tr></tbody></table>
+
+
+
+&nbsp; &nbsp; <a href="http://geosoft.no/development/cpppractice.html#introduction">1 Introduction</a><br>
+  &nbsp; &nbsp; &nbsp; &nbsp; <a href="http://geosoft.no/development/cpppractice.html#Layout of the Recommendations">1.1 Layout of the Recommendations</a><br>
+  &nbsp; &nbsp; &nbsp; &nbsp; <a href="http://geosoft.no/development/cpppractice.html#Recommendation">1.2 Recommendations Importance</a><br>
+  <br>
+
+&nbsp; &nbsp; <a href="http://geosoft.no/development/cpppractice.html#Transition from C to C++">2 Transition from C to C++</a>
+  <br>
+
+&nbsp; &nbsp; <a href="http://geosoft.no/development/cpppractice.html#Constructors, Destructors and Assignment Operators">3 Constructors, Destructors and Assignment Operators</a>
+  <br>
+
+&nbsp; &nbsp; <a href="http://geosoft.no/development/cpppractice.html#Operators">4 Operators</a>
+  <br>
+
+&nbsp; &nbsp; <a href="http://geosoft.no/development/cpppractice.html#Inheritance">5 Inheritance</a>
+  <br>
+
+&nbsp; &nbsp; <a href="http://geosoft.no/development/cpppractice.html#Exceptions">6 Exceptions</a>
+  <br>
+
+&nbsp; &nbsp; <a href="http://geosoft.no/development/cpppractice.html#Miscellaneous">7 Miscellaneous</a>
+  <br>
+
+&nbsp; &nbsp; <a href="http://geosoft.no/development/cpppractice.html#References">8 References</a>
+  <br>
+  <br>
+
+<table cellpadding="8" border="0" cellspacing="0"><tbody><tr><td>
+  <script type="text/javascript"><!--
+    google_ad_client = "ca-pub-1737499834905788";
+    /* CppPractice */
+    google_ad_slot = "4558416304";
+    google_ad_width = 728;
+    google_ad_height = 90;
+    //-->
+  </script>
+  <script type="text/javascript" src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+  </script>
+</td></tr></tbody></table>
+
+
+<!--
+*******************************************************************************
+
+   1 INTRODUCTION
+
+*******************************************************************************
+-->
+
+
+<hr size="1">
+<h1>
+<a name="introduction"></a>1 Introduction</h1>
+
+<p>
+C++ programming guidelines often mix coding style issues, good programming
+practice and program design issues in a somewhat confusing manner.
+The present document focus mainly on good C++ programming practice.
+For guidelines on C++ programming <em>style</em> refer to the
+<a href="http://geosoft.no/development/style.html">C++ Programming Style Guidelines</a>.
+For guidelines on programming design issues, consult writings on
+programming patterns, object-oriented software design etc.
+
+</p><p>
+The recommendations given in this document are based on writings by
+Scott Meyers (see <a href="http://geosoft.no/development/cpppractice.html#ref1">[1]</a> - <a href="http://geosoft.no/development/cpppractice.html#ref3">[3]</a>),
+as well as other sources.
+
+
+</p><h3>
+<a name="Layout of the Recommendations"></a>1.1 Layout of the
+Recommendations.</h3>
+
+<p>
+The recommendations are grouped by topic and each recommendation is
+numbered to make it easy to refer to during code reviews.
+
+</p><p>
+Layout of the recommendations is as follows:
+
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+Recommendation short description
+</td>
+</tr>
+
+<tr>
+<td><tt>Example if applicable</tt></td>
+</tr>
+
+<tr>
+<td class="rationale">
+Motivation, background and additional information.
+</td>
+</tr>
+</tbody></table>
+
+
+</p><h3>
+<a name="Recommendation"></a>1.2 Recommendation Importance</h3>
+
+<p>
+In the guideline sections the terms <i>must</i>, <i>should</i>and
+<i>can</i> have special meaning. A <i>must</i> requirement must be followed,
+a <i>should</i>is a strong recommendation, and a <i>can</i> is a general
+guideline.
+
+
+
+<!--
+---------------------------------------------------------------------------
+
+ S E C T I O N
+
+---------------------------------------------------------------------------
+-->
+<br>
+<br>
+<br>
+</p><h1>
+<a name="Transition from C to C++"></a>2 Transition from C to C++</h1>
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+1. #define statements should be avoided.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+const double PI = 3.1415; &nbsp; &nbsp; // NOT:  #define PI 3.1415 <br>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+<tt>#define</tt> is not part of the C++ language definition and since C++
+provides constructs that make <tt>#define</tt> superflous,
+these should be preferred.
+<p>
+Instead of #define constants, use const variables, or better yet: Use
+member functions to access constants (See <a href="http://geosoft.no/development/cpppractice.html#ref1">[1]</a>).
+</p><p>
+Instead of typeless macros use functions with template parameters.
+</p></td>
+</tr>
+</tbody></table>
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+<p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+2. The iostream library should be preferred to stdio.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+#include &lt;iostream&gt; &nbsp; &nbsp; // NOT: #include &lt;stdio.h&gt;
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+The stdio has been replaced by the much more powerful iostream library, and
+when programming C++ the latter should be preferred.
+</td>
+</tr>
+</tbody></table>
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+3. C++ style casts should be preferred to C style casts.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+static_cast&lt;double&gt; intValue; &nbsp; &nbsp; // NOT: (double) intValue
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+</td>
+</tr>
+</tbody></table>
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+4. <em>0</em> should be used instead of <em>NULL</em>.
+</td>
+</tr>
+
+<tr>
+<td></td>
+</tr>
+
+<tr>
+<td class="rationale">
+<i>NULL</i>is part of the standard C library, but is made obsolete in C++.
+</td>
+</tr>
+</tbody></table>
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+5. References should be preferred to pointers.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+Pointers should be used if and only if it should be possible for the
+referred object to be <em>null</em>.
+<p>
+Example: If a person is modelled as an object, the persons parents should be
+<em>references</em> to persons (everybody has parents) while siblings
+should be <em>pointers</em> to persons.
+</p></td>
+</tr>
+</tbody></table>
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+6. const should be used wherever possible.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+The <i>const</i> keyword is a documentation aid.
+<p>
+In particular, member functions that does not affect the state of an object
+is to be declared <i>const</i>. These are the only functions which may be
+invoked on a const object.
+</p></td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+7. Pass-by-value should be avoided for objects.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+myMethod (const SomeClass &amp;object) // NOT: myMethod (SomeClass object)
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+There are two reasons for this. First is of performance.
+Pass by value for objects always involves creating a temporar object using
+the copy constructor of the objects class and destroying the object again
+on the method exit.
+<p>
+Second reason is that objects passed by value through a base-class variable
+will in effect behave as a base-class object without the extended information
+defined by the derived class.
+</p></td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+8. Variable argument lists (...) should be avoided.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+Variable argument lists prohibit strong type checking as provided by C++.
+In most cases variable argument lists can be exchanged by function
+overloading and by using default arguments.
+</td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+9. new and delete should be preferred to malloc, realloc and free.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+In C++ there is no need for the older memory management functions
+malloc, realloc and free. It enhances readability of the code to use
+one consistent set of memory management methods. Also it makes deallocating
+memory safer, since it is dangerous to do <tt>delete</tt> on a
+<tt>malloc</tt>'ed object or <tt>free</tt> on a <tt>new</tt>'ed object.
+</td>
+</tr>
+</tbody></table>
+
+
+
+
+
+
+<!--
+---------------------------------------------------------------------------
+
+ S E C T I O N
+
+---------------------------------------------------------------------------
+-->
+
+<br>
+<br>
+<br>
+</p><h1>
+<a name="Constructors, Destructors and Assignment Operators"></a>
+3 Constructors, Destructors and Assignment Operators</h1>
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+<p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+10. A copy constructor and an assignment operator should always be defined
+for classes with dynamically allocated memory (<a href="http://geosoft.no/development/cpppractice.html#ref1">[1]</a>, Item 11).
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+Unless the copy constructor and the assignment operator is explicitly
+defined, the compiler will generate them automatically.
+If the class use dynamically allocated memory, the default generated
+copy constructor and assignment operator will most often not behave as
+expected. The exception to this if when multiple objects of the same
+class indeed <em>should</em> share a data area. In this case it is
+necessary to make sure that the shared data is not deallocated as long
+as there are references to it.
+</td>
+</tr>
+</tbody></table>
+
+
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+11. The assignment operator should always return a reference to *this.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+MyClass&amp; MyClass::operator= (const MyClass&amp; rhs) <br>
+{ <br>
+&nbsp;  ... <br>
+&nbsp;  return *this; <br>
+} <br>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+This is done to have the user defined assignment operator mimic
+assigment of built in types.
+<p>
+For instance will the following statement be both possible and meaningful:
+</p><p>
+<tt>
+MyClass a, b, c;<br>
+a = b = c;<br>
+</tt>
+</p></td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+12. The assignment operator should always check for assignment to self.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+MyClass&amp; MyClass::operator= (const MyClass&amp; rhs) <br>
+{ <br>
+&nbsp;  if (this != &amp;rhs) { <br>
+&nbsp; &nbsp;   ... <br>
+&nbsp;  } <br>
+   <br>
+&nbsp;  return *this;   <br>
+} <br>
+
+<br>
+<br>
+
+MyClass&amp; MyClass::operator= (const MyClass&amp; rhs) <br>
+{ <br>
+&nbsp;  if (*this != rhs) { <br>
+&nbsp; &nbsp;   ... <br>
+&nbsp;  } <br>
+   <br>
+&nbsp;  return *this;   <br>
+} <br>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+Which of the versions above that are chosen depends on the class at hand.
+First version simply just check if the rhs and this points
+to the same location in memory. This is sufficient in most cases.
+The second version checks for equality using operator == (assuming it is
+defined).
+</td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+13. The assignment operator of a derived class must explicitly perform
+the assignment of its base class.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+Derived&amp; Derived::operaor (const Derived&amp; rhs) <br>
+{ <br>
+&nbsp;  if (this != &amp;rhs) { <br>
+&nbsp; &nbsp;   Base::operator= (rhs); <br>
+<br>
+&nbsp; &nbsp;   ...  // Then do assignment of own stuff <br>
+&nbsp;  }  <br>
+<br>
+&nbsp;  return *this; <br>
+} <br>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+The base class assignment is never automatically called as one could
+beleve. Some compilers will not accept the above construct if the
+assigment operator of the base class is automatically generated.
+In this case use:<br>
+<br>
+<tt>
+static_cast<base&>(*this) = rhs; <br>
+</base&></tt>
+<br>
+which downcasts this to its base class and force the assignment through
+this base class reference.
+</td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+14. Initialization should be preferred to assignments in constructors.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+Even if the syntax of initialization is questionable, there are benefits
+of using it rather than constructor assignments.
+</td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+15. The destructor should be virtual if and only if the class contains
+virtual methods (<a href="http://geosoft.no/development/cpppractice.html#ref1">[1]</a>, Item 14).
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+When <tt>delete</tt> is used on a derived object where the base class
+destructor is not virtual, only the base class destructor will be called.
+<p>
+On the other hand, if a class does not contain any virtual members,
+it should not be used as a base class at all. In these cases it does not
+make sense to declare the destructor virtual both because it is not needed
+and because it will increase objects of the class with a completely
+unneccesary vptr and an associated vtbl.
+</p></td>
+</tr>
+</tbody></table>
+
+
+
+
+<!--
+---------------------------------------------------------------------------
+
+ S E C T I O N
+
+---------------------------------------------------------------------------
+-->
+<br>
+<br>
+<br>
+</p><h1>
+<a name="Operators"></a>4 Operators</h1>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+<p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+16. Both == and != should be implemented if one of them are needed.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+bool C::operator!= (const C&amp; lhs) <br>
+{<br>
+&nbsp;  return !(this == lhs);<br>
+}<br>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+In most cases the != operator can be derrived from the == operator as
+shown in the example. This is not automatically done by C++ as one could
+expect however.
+</td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+17. Operators &amp;&amp;, || and , must never be
+overloaded (<a href="http://geosoft.no/development/cpppractice.html#ref2">[2]</a>, Item 7).
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+Problem with user defined versions of these operators is that they will
+not get the same behaviour as the default versions for the standard types.
+<p>
+C++ employs a short-circuit evaluation of boolean expressions which means
+that as soon the truth or falsehood of an expression has been determined,
+evaluation of the expression ceases. There is no way this behaviour can
+be transerred to the user defined operator methods.
+</p></td>
+</tr>
+</tbody></table>
+
+
+
+
+
+<!--
+---------------------------------------------------------------------------
+
+ S E C T I O N
+
+---------------------------------------------------------------------------
+-->
+<br>
+<br>
+<br>
+</p><h1>
+<a name="Inheritance"></a>5 Inheritance</h1>
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+<p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+18. "Isa" relationship should be modelled by inheritance, "has-a"
+should be modelled by containment.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+class B : public A &nbsp; &nbsp; // B "is-a" A <br>
+{ <br>
+&nbsp;   ... <br>
+} <br>
+ <br>
+ <br>
+
+class B <br>
+{ <br>
+&nbsp;  ...  <br>
+ <br>
+&nbsp;   private: <br>
+&nbsp; &nbsp;     A  a_;  &nbsp; &nbsp; // B "has-a" A <br>
+} <br>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+</td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+19. Non-virtual methods must never be redefined by a subclass.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+There are two reasons for this. First is that if the method <em>needs</em>
+to be redefined, then the subclass should not inherit from the base class
+in the first place. It fails to be an "is-a" of the base class.
+<p>
+Then there is a technical reason. A non-virtual function is statically bound
+and a reference to the base class will always invoke the method of the
+base class even if the object is derived from the base class.
+</p></td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+20. Inherited default parameters must never be redefined.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+This is related to the previous rule. ...
+</td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+21. Private inheritance must be avoided.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+class C &nbsp; &nbsp; &nbsp;   // NOT:  class C : private B<br>
+{ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; // &nbsp; &nbsp; &nbsp;{ <br>
+&nbsp;  ...  &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;//  &nbsp; &nbsp; &nbsp; &nbsp;...<br>
+&nbsp;  private: &nbsp; &nbsp;// &nbsp; &nbsp; &nbsp;}<br>
+&nbsp; &nbsp;   B  b_;<br>
+}<br>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+While public inheritence model an "is-a" relationship, private
+inheritance doesn't model anything at all, and is purely an
+implementation construct for sharing code with the class being
+inherited. This is better achieved by containment.
+<p>
+Protected inheritance must be avoided.
+</p></td>
+</tr>
+</tbody></table>
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+22. Downcasting must be avoided.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+derived = static_cast&lt;DerivedClass*&gt; base;
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+The need for downcasting reveals a design flaw. Properly written C++
+code should never branch on the type of objects (<em>"if object A is of
+type so-and-so do this, else do that"</em>). Use virtual
+functions instead.
+</td>
+</tr>
+</tbody></table>
+
+
+
+
+<!--
+---------------------------------------------------------------------------
+
+ S E C T I O N
+
+---------------------------------------------------------------------------
+-->
+<br>
+<br>
+<br>
+</p><h1>
+<a name="Exceptions"></a>7 Exception</h1>
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+<p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+23. Exceptions should be caught by reference.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+try { <br>
+&nbsp; ... <br>
+} <br>
+catch (Exception&amp; exception) { <br>
+&nbsp; ... <br>
+} <br>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+</td>
+</tr>
+</tbody></table>
+
+
+
+
+
+
+
+
+
+
+<!--
+---------------------------------------------------------------------------
+
+ S E C T I O N
+
+---------------------------------------------------------------------------
+-->
+<br>
+<br>
+<br>
+</p><h1>
+<a name="Miscellaneous"></a>7 Miscellaneous</h1>
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+<p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+24. Properly differentiate between member methods, non-member methods and
+friend methods.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+<ul>
+<li> Virtual methods must be members
+</li><li> operator&gt;&gt; and operator&lt;&lt; are never members. If they need access to
+non-public members of the class to which they are associated they should
+be friend functions.
+</li><li> If a method needs type conversion on its left-most argument
+the method must be a non-member method. If in addition it need access to
+non-public members of the class to which it is associated it should
+be declared friend function
+</li><li> Everything else should be member methods.
+</li></ul></td>
+</tr>
+</tbody></table>
+
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+25. Implicitly generated methods that are not to be used should be
+explicitly disallowed.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+class C <br>
+{ <br>
+&nbsp;  ... <br>
+ <br>
+&nbsp;  private: <br>
+&nbsp; &nbsp;   C&amp; operator= (const C&amp; rhs);  // Don't define <br>
+} <br>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+By declaring such methods private and skip their definition, attempts
+to call them will be trapped by the compiler.
+<p>
+Methods that are implicitly generated by the compiler if they are not
+explicitly defined are:
+</p><ul>
+<li>Default constructor (<tt>C::C()</tt>)
+</li><li>Copy constructor (<tt>C::C (const C&amp; rhs)</tt>)
+</li><li>Destructor (<tt>C::~C()</tt>)
+</li><li>Assignment operator (<tt>C&amp; C::operator= (const C&amp; rhs)</tt>)
+</li><li>Address-of operator (<tt>C* C::operator&amp;()</tt>)
+</li><li>Address-of operator (<tt>const C* C::operator&amp;() const;</tt>)
+</li></ul></td>
+</tr>
+</tbody></table>
+
+
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+26. Singleton objects should be preferred to global variables.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+class C <br>
+{ <br>
+&nbsp;  public: <br>
+&nbsp; &nbsp;   static const C* getInstance() <br>
+&nbsp; &nbsp;   { <br>
+&nbsp; &nbsp; &nbsp;    if (!instance_) instance_ = new C; <br>
+&nbsp; &nbsp; &nbsp;    return instance_; <br>
+&nbsp; &nbsp;   } <br>
+  <br>
+&nbsp;  private: <br>
+&nbsp;  &nbsp;  C(); <br>
+&nbsp;  &nbsp;  static C *instance_; // Defined in the source file<br>
+} <br>
+
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+The singleton approach solves the problem of the undefined order of
+initialization of global objects which can result in objects referring
+to other objects not yet initialized.
+<p>
+In general, there is no need to use global objects in C++ at all.
+</p></td>
+</tr>
+</tbody></table>
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+27. Functions that can be implemented using a class' public interface
+should not be members.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+
+</td>
+</tr>
+</tbody></table>
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+28. A public member function must never return a non-const reference or
+pointer to member data (<a href="http://geosoft.no/development/cpppractice.html#ref5">[5]</a>, Rule 29).
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+Returning a non-const reference to memeber data violates the encapsulation
+of the class.
+</td>
+</tr>
+</tbody></table>
+
+
+
+<!--
+****************************************************************************
+   Rule
+****************************************************************************
+-->
+</p><p>
+<table border="" width="100%">
+<tbody><tr>
+<td class="practice">
+29. The return type of a function must always be specified explicitly.
+</td>
+</tr>
+
+<tr>
+<td>
+<tt>
+int function() &nbsp; &nbsp; // NOT: function()<br>
+{ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;&nbsp; // &nbsp; &nbsp; &nbsp;{<br>
+&nbsp;  ... &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;// &nbsp; &nbsp; &nbsp; &nbsp;...<br>
+} &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;// &nbsp; &nbsp;&nbsp; }<br>
+</tt>
+</td>
+</tr>
+
+<tr>
+<td class="rationale">
+Functions, for which no return type is explicitly declared, implicitly receive
+<tt>int</tt> as the return type. Functions must never rely on this fact.
+</td>
+</tr>
+</tbody></table>
+
+
+
+<br>
+<br>
+<br>
+</p><h1> <a name="References"></a>8 References
+</h1>
+
+<p><a name="ref1"></a>[1] Effective C++ Second Edition, Scott Meyers - Addison-Wesley 1998
+
+</p><p><a name="ref2"></a>[2] More Effective C++, Scott Meyers - Addison-Wesley, 1996
+
+</p><p><a name="ref3"></a>[3] <a href="http://www.cuj.com/archive/1802/feature.html">How Non-Member Functions Improve Encapsulation</a>, Scott Meyers - C/C++ Users Journal, February 2000
+
+</p><p><a name="ref4"></a>[4] <a href="http://geosoft.no/development/style.html">C++ Programming Style Guide
+
+</a></p><p><a name="ref5"></a>[5] <a href="http://geosoft.no/development/Don't%20have%20this%20yet">Programming in C++, Rules and Recommendations, M. Henricson / E. Nyquist, 1992
+
+
+
+
+</a></p></body></html>
