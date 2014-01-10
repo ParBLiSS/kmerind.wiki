@@ -5,7 +5,7 @@ We base our _style_ and _best practice_ guidelines on the ones at [geosoft.no](h
 * [Syle guidelines](http://geosoft.no/development/cppstyle.html)
 * [Best practice](http://geosoft.no/development/cpppractice.html)
 
-## Style guideline additions:
+## Style guideline modifications:
 
 * **11.** Don't use the underscore `_` suffix for private members.
 * **24.** We use the `Id` suffix instead of the `No` suffix.
