@@ -13,12 +13,30 @@ We base our _style_ and _best practice_ guidelines on the ones at [geosoft.no](h
 * **36.** In some cases it might be permitted to define methods in the header files (e.g. when templating)
 * **58.** `break` and `continue` are permitted.
 * **70.** Use `nullptr` for Null-Pointers instead of `0` or `NULL`
-* **75.** For the `else` block, either put opening and closing bracket on the same line or both on separate lines.
+* **75.** For the `else` block, either put opening and closing bracket on the same line or both on separate lines:
 
         // DO:
         if ( ) {
           // do something
         } else {
+          // do something else
+        }
+        
+        // DO:
+        if ( )
+        {
+          // do something
+        }
+        else
+        {
+          // do something else
+        }
+
+        // DON'T: (don't mix it up)
+        if ( ) {
+          // do something
+        }
+        else {
           // do something else
         }
 
