@@ -4,7 +4,7 @@ We base our _style_ and _best practice_ guidelines on the ones at [geosoft.no](h
 
 * [Syle guidelines](http://geosoft.no/development/cppstyle.html) (Mirrors: [pdf](geosoft_mirror/cppstyle.pdf) [html](geosoft_mirror/cppstyle.html))
 * [Best practice](http://geosoft.no/development/cpppractice.html) (Mirrors: [pdf](geosoft_mirror/cpppractice.pdf) [html](geosoft_mirror/cpppractice.html))
-* [Additional C++ practice guidelines](google style guide)
+* [Additional C++ programming guidelines](google style guide)
 
 ## Style guideline modifications:
 
