@@ -14,6 +14,7 @@ We base our _style_ and _best practice_ guidelines on the ones at [geosoft.no](h
 * **58.** `break` and `continue` are permitted.
 * **70.** Use `nullptr` for Null-Pointers instead of `0` or `NULL`
 * **75.** For the `else` block, either put opening and closing bracket on the same line or both on separate lines.
+
         ```
         // DO:
         if ( ) {
