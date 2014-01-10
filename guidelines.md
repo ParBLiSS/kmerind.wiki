@@ -53,6 +53,6 @@ We base our _style_ and _best practice_ guidelines on the ones at [geosoft.no](h
 
 ## Additional best practice policies/guidelines
 
-Additionally to the practice guidelines from [geosoft.no](http://geosoft.no/) we use part of the [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml). 
+Additionally to the practice guidelines from [geosoft.no](http://geosoft.no/) we use part of the [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml):
 
 * See our [Additional practice guidelines](google style guide)
