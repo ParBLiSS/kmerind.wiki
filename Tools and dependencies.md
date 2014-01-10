@@ -29,6 +29,8 @@ gcc
 
 ## Testing
 
+* I suggest to use [Cppcheck](http://cppcheck.sourceforge.net/) for static code checking (additional to using -Wall and other compiler warning flags)
+
 ** TODO **
 
 * we need yet to define a testing strategy and a framework for regression and unit testing
