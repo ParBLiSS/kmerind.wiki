@@ -1,6 +1,6 @@
-# C++ Style Guide / Policy #
+# Additional practice guidelines #
 
-This style guide is based on the [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml). We modified it, because we don't agree with all of the policies from the Google Style Guide.
+The following guidelines are mostly based on the [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml). We modified it, because we don't agree with all of the policies from the Google Style Guide.
 
 [TOC]
 
