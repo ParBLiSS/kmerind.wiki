@@ -223,9 +223,3 @@ Usage of boost libraries is allowed.
 ### C++11 ###
 
 We are using features of the C++11 standard.
-
-## Naming ##
-
-** TODO ** do this section
-
-** TODO ** maybe add the naming and formatting style guides to a separate wiki
