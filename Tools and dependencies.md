@@ -1,3 +1,5 @@
+# Tools and dependencies
+
 We use the following tools and dependencies in this project:
 
 ### Documentation / Commenting
@@ -11,7 +13,7 @@ gcc
 
 ## Make configuration
 
-cmake
+[cmake](http://www.cmake.org/)
 
 ## Build management
 
