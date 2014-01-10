@@ -96,11 +96,11 @@ Example:
 ```c++
 class Foo
 {
-private:
-    int bar;
 public:
     int getBar();
     void setBar(int bar);
+private:
+    int bar;
 }
 ```
 
