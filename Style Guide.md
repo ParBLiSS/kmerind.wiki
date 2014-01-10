@@ -104,13 +104,6 @@ public:
 }
 ```
 
-
-### Declaration order ###
-
-Data members before methods.
-
-**TODO** `was it private before public?`
-
 ### Write small functions ###
 
 Prefer small functions, don't implement complex algorithms in class member functions.
