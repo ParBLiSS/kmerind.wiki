@@ -29,6 +29,11 @@ We base our _style_ and _best practice_ guidelines on the ones at [geosoft.no](h
 * **85.** Don't put a space between the function name and the first `(`. DO: `foo(bar)`, NOT: `foo (bar)`.
 * **90.** - **94.** We use Doxygen style comments.
 
+* colon between class name and superclass list is surrounded by space.  Elsewhere colon is suffixed with a space (label, switch cases)
+        class A : B, C
+* throw declaration has the form
+        throw (...)
+* constructor initializer list's colon should go on the next line if wrapping.
 
 ## Practice guideline modifications:
 
