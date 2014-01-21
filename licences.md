@@ -31,4 +31,4 @@ Published on: own FTP
 
 - [Seqan](http://www.seqan.de/): NewBSD / `BSD/3-clause`
 
-Published: own hosting of [Trac](http://trac.edgewall.org/)
+Published: own hosting via [Trac](http://trac.edgewall.org/) (link was dead for me though)
