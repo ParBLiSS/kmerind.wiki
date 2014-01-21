@@ -9,4 +9,26 @@ Licences, that other people use:
 - [Glimmer](http://ccb.jhu.edu/software/glimmer/index.shtml): Artistic License
 - [Kraken](http://ccb.jhu.edu/software/kraken/): GPLv3
 
+Published on: own website, sourceforge, and newly: GitHub
 
+## ANL ##
+
+- KMI : can't find any published code
+
+## Mihai Pop (University of Maryland) ##
+
+- [AMOS](http://sourceforge.net/apps/mediawiki/amos/index.php?title=AMOS): Artistic License
+
+Published on: sourceforge
+
+## Broad Institute ##
+
+- [ALLPATHS-LG](http://www.broadinstitute.org/software/allpaths-lg/blog/?page_id=12): MIT License
+
+Published on: own FTP
+
+## Sequan ##
+
+- [Seqan](http://www.seqan.de/): NewBSD / `BSD/3-clause`
+
+Published: own hosting of [Trac](http://trac.edgewall.org/)
