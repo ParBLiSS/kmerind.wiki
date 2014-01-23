@@ -1,13 +1,13 @@
 Licences, that other people use:
 
 
-## requirements ##
+## Requirements ##
 Library specification should be open and usable by all.  We will provide reference implementation.  Others (individuals, academic groups, companies) can provide specific implementations.  Contribution back to reference implementation is encouraged.
 
-Reference implementation should be free for individual, academics, and government to use.  Commercial companies may redistribute with their commercial products provided that 1. the commercial product is free and/or opensource, in which case license is granted to the commercial company without charge, or 2. the commercial product is for profit, in which case royalty-based license will need to be negotiated on a case by case basis.
+Reference implementation should be free for individual, academic, and governmental use.  A commercial company may redistribute the specification and implementation with a commercial product with the following conditions: 1. a free-of-charge license is granted if the product and any derivatives are free of charge and/or open source, 2. a royalty based license will be negotiated on a case by case basis if the product is for sale and directly or indirectly (through third party free software) utilizes the reference implementation. 
 
-This translates to 4 basic license categories, with specification being the most permissive.
-
+alternatively, if we can define "for profit" we can use 2 licenses for the reference implementation.
+alternatively, if we separate only by "individual/academic/government" vs "company", we can also use 2 license, with the second possibly be free.
 
 
 ## Other projects ##
