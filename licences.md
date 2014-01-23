@@ -1,5 +1,12 @@
 Licences, that other people use:
 
+## Other projects ##
+
+- [MPICH](http://trac.mpich.org/projects/mpich/browser/COPYRIGHT) : Their own (MIT Style) License.
+- [OpenMPI](http://www.open-mpi.org/community/license.php): New BSD
+- [LAPACK](http://www.netlib.org/lapack/LICENSE): New BSD
+- 
+
 ## Steven Salzberg ##
 
 - [Bowtie](http://bowtie-bio.sourceforge.net/index.shtml): Artistic License
