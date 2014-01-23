@@ -4,7 +4,7 @@ Licences, that other people use:
 
 - [MPICH](http://trac.mpich.org/projects/mpich/browser/COPYRIGHT) : Their own (MIT Style) License.
 - [OpenMPI](http://www.open-mpi.org/community/license.php): New BSD
-- [BLAS] http://www.netlib.org/blas/faq.html#2: Artistic like.
+- [BLAS](http://www.netlib.org/blas/faq.html#2) : Artistic like.
 - [LAPACK](http://www.netlib.org/lapack/LICENSE): New BSD
 - [MPI]
 - [OpenMP]
