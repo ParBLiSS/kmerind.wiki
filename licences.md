@@ -6,6 +6,7 @@ Licences, that other people use:
 - [OpenMPI](http://www.open-mpi.org/community/license.php): New BSD
 - [BLAS](http://www.netlib.org/blas/faq.html#2) : Artistic like.
 - [LAPACK](http://www.netlib.org/lapack/LICENSE): New BSD
+- [SCALAPACK]()
 - [MPI]
 - [OpenMP]
 
