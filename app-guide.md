@@ -53,9 +53,11 @@ Three Kmer Indexes classes are currently provided.  All use MPI and OpenMP as th
 ```sh
 template<unsigned int Kmer_Size, typename Alphabet> class KmerCountIndex;
 ```
+
 ```sh
 template<unsigned int Kmer_Size, typename Alphabet> class KmerPositionIndex;
 ```
+
 ```sh
 template<unsigned int Kmer_Size, typename Alphabet> class KmerPositionAndQualityIndex;
 ```
@@ -66,15 +68,19 @@ Each class provides the following functions:
 ```sh
 void build(const std::string &filename, const int &nthreads)
 ```
+
 ```sh
 void sendQuery(const KmerType & kmer)
 ```
+
 ```sh
 void flushQuery()
 ```
+
 ```sh
 void query(const std::vector<KmerType>& kmers)
 ```
+
 ```sh
 void finalize()
 ```
@@ -133,17 +139,17 @@ index.flushQuery();
 The queries are queued and sent asynchronous to the MPI process with the appropriate data.  When `flushQuery()` is called, all pending communications (queries) are sent.  The results are streamed back and processed by `myCallback` function asynchronously.  An example implementation of `myCallback` function is show below:
 
 ```sh
-       void myCallback(std::pair<KmerType, size_t>* answers, std::size_t answer_count) 
-        {
-          for (size_t i = 0; i < answer_count; ++i) {
-            KmerType key;
-            size_t val;
-            std::tie(key, val) = answers[i];
+void myCallback(std::pair<KmerType, size_t>* answers, std::size_t answer_count) 
+{
+   for (size_t i = 0; i < answer_count; ++i) {
+     KmerType key;
+     size_t val;
+     std::tie(key, val) = answers[i];
 
-            if (val > this->threshold)
-              printf("high frequency kmer:  %s", key.toString().c_str(), val);
-          }
-       };
+     if (val > this->threshold)
+       printf("high frequency kmer:  %s", key.toString().c_str(), val);
+     }
+};
 ```
 
 The example above prints only Kmers with count greater than some threshold, e.g. 60.  While this example shows a sequential callback, a parallel version can be implemented as well.
