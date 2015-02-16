@@ -3,6 +3,7 @@
 The BLISS library contains high level api for integration into exisiting or new applications.  
 
 The design goals of these APIs are
+
 1. semantically clear
 2. simple to use
 3. hides (most of) complexity of parallel backend
