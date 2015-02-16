@@ -99,9 +99,9 @@ Note that an MPI communicator must be supplied (MPI_COMM_WORLD suffices), and it
 
 Next of importance is a callbackFunction with the form
 
-```
-void myCallback(std::pair<KmerType, ValueType>*, std::size_t);
 ```sh
+void myCallback(std::pair<KmerType, ValueType>*, std::size_t);
+```
 
 
 ValueType is `size_t` for KmerCountIndex,  `bliss::io::FASTQSequenceId` for KmerPositionIndex, and `std::pair<bliss::io::FASTQSequenceId, float>` for KmerPositionAndQualityIndex.
