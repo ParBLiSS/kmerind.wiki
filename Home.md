@@ -1,6 +1,6 @@
-# Welcome
+# Welcome #
 
-## For Library Developers
+## For Library Developers ##
 
 Take a look at the following pages:
 
@@ -8,10 +8,10 @@ Take a look at the following pages:
 * [Tools and project dependencies](Tools and dependencies)
 * [Developer's guide](dev-guide)
 
-## For Application Developers
+## For Application Developers ##
 
 * [High Level API](app-guide)
 
-## Modules
+## Modules ##
 
 * [Indexing](Indexing)
