@@ -9,4 +9,4 @@ The Indexing Module provides 2 broad set of indexing capabilities
 
 ## K-mer relationship and counts
 
-TBD
+Same design and implementation as above.
