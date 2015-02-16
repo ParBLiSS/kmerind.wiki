@@ -1,18 +1,16 @@
 # Welcome
 
-## Temporary (just for us)
-
-* [Choosing a license](licences)
-
-
-## For developers
+## For Library Developers
 
 Take a look at the following pages:
 
 * [C++ Programming Guidelines](guidelines)
 * [Tools and project dependencies](Tools and dependencies)
-* [Build Server](buildserver)
+* [Developer's guide](dev-guide)
 
+## For Application Developers
+
+* [High Level API](app-guide)
 
 ## Modules
 
